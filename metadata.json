@@ -1,0 +1,5 @@
+{
+  "name": "EcoTrek",
+  "description": "A simple mobile-first web app that lets users log daily eco activities, track their progress with points and badges, and earn rewards. It uses AI to verify activities via photo uploads.",
+  "requestFramePermissions": []
+}
